@@ -32,7 +32,7 @@
       <plugin>
         <groupId>org.apache.felix</groupId>
         <artifactId>maven-bundle-plugin</artifactId>
-        <version>5.1.9</version>
+        <version>6.2.0</version>
         <configuration>
           <instructions>
           	<Fragment-Host>com.googlecode.libphonenumber</Fragment-Host>
@@ -41,7 +41,7 @@
       </plugin>
       <plugin>
         <artifactId>maven-jar-plugin</artifactId>
-        <version>3.3.0</version>
+        <version>3.5.1</version>
         <executions>
           <execution>
             <id>default-jar</id>
@@ -79,12 +79,12 @@
     <dependency>
       <groupId>com.googlecode.libphonenumber</groupId>
       <artifactId>libphonenumber</artifactId>
-      <version>8.13.50-SNAPSHOT</version>
+      <version>9.0.44</version>
     </dependency>
     <dependency>
       <groupId>com.googlecode.libphonenumber</groupId>
       <artifactId>prefixmapper</artifactId>
-      <version>2.244-SNAPSHOT</version>
+      <version>3.44</version>
     </dependency>
   </dependencies>
 
